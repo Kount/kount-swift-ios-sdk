@@ -6,23 +6,23 @@
 	<dict>
 		<key>ios-arm64/KountSDK.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		ylqnEdydHV2SmnGi63J+uOGDrkE=
+		1uDvdkryRujHKdRB3XESKfJrMms=
 		</data>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		BtiIzJJJGqIeEu19fmRsZFnNcfM=
+		pBoBHYVVfcPKNaowFDGnyHLnaUE=
 		</data>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		h9WjaHXuzG3xgBE3WLpjkU7vCnc=
+		tWKy9JvrnxIUBcgREeSL11z4PFY=
 		</data>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		XirXU0+1sJvmXzhZ5hzatzs9/JE=
+		Efesz5lDsx2MH15DFQyGiTZeleg=
 		</data>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		h9WjaHXuzG3xgBE3WLpjkU7vCnc=
+		tWKy9JvrnxIUBcgREeSL11z4PFY=
 		</data>
 		<key>ios-arm64/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -30,47 +30,47 @@
 		</data>
 		<key>ios-arm64/libKountSDK.a</key>
 		<data>
-		4EhaFmJ5hnpQawbmcVjmUuEuPO4=
+		WbfdD7WkNqv7fHxoz8uTqYnwaro=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		GCy1EJL33IFmQgeKURmIMjpjFdc=
+		ufHVLKDxgcJZb0CGWdeSjZlFQ4A=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		8QQahiecmWqzxmfq9SQuJm9uqaw=
+		NFI1maOolWb3LZn2/7fV7wknywA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		BtiIzJJJGqIeEu19fmRsZFnNcfM=
+		pBoBHYVVfcPKNaowFDGnyHLnaUE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		jPS+tXo8eML5H7eQdg7t8UnhxxU=
+		8TcU68lG7BKQxDlupqu9Yihqw2Q=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		30YtCtjzf+25Q6o+4VKxwf50Zms=
+		lj12XlNTDv8j+NJG6OeYkjotL/k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		jPS+tXo8eML5H7eQdg7t8UnhxxU=
+		8TcU68lG7BKQxDlupqu9Yihqw2Q=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		BtiIzJJJGqIeEu19fmRsZFnNcfM=
+		pBoBHYVVfcPKNaowFDGnyHLnaUE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		qTeUJcH3qyBx8+ZvxwWxcS5Ock0=
+		sahVAkrKoN3OnCNYxp1WC4VnRE0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		64l9qh8C7oRh3vbUPUlTwAok7hE=
+		2ZUcu7qG4h5RGWCyVYeVy+yPfGk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		qTeUJcH3qyBx8+ZvxwWxcS5Ock0=
+		sahVAkrKoN3OnCNYxp1WC4VnRE0=
 		</data>
 		<key>ios-arm64_x86_64-simulator/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -78,7 +78,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/libKountSDK.a</key>
 		<data>
-		XxjZnOoJWMvaNVTlrTSdtmhNB0M=
+		LLsVwJN8PD4IAXvZZNjQRvUWYCg=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -87,35 +87,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kb/eTxMeb1/dy2YvsqTGON6/59ebF3ioGOlvuq9JELI=
+			AOML/hp/RB3a3O1gq1aNhTNmhU+2gSxQ0PkeojCwGuE=
 			</data>
 		</dict>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zyctPwUQXfgjXqBC5/xFq2ZiJ+e/opaSOXLpeEFuNt4=
+			JTlSf7dJT+eDQujSG3GtPJo2+Fx+Zd6SWoywtJ8OgBA=
 			</data>
 		</dict>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1y0RXbKJrk5mbSjN423V45m4b7jg7rXSNz4dr+ane9o=
+			uEK2eGwkmfx6NG63DamkjPwjLFYQNB1DyHRVjI8Ryt8=
 			</data>
 		</dict>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			wKQKDSK6CJewDwjXYrX6JM6gnHSFqD9j8TlU5jearGE=
+			CKQUB4Xp89GGRTrmfaHWka+/aA7zN4CFXh6obrHd7xc=
 			</data>
 		</dict>
 		<key>ios-arm64/KountSDK.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1y0RXbKJrk5mbSjN423V45m4b7jg7rXSNz4dr+ane9o=
+			uEK2eGwkmfx6NG63DamkjPwjLFYQNB1DyHRVjI8Ryt8=
 			</data>
 		</dict>
 		<key>ios-arm64/PrivacyInfo.xcprivacy</key>
@@ -129,77 +129,77 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6P2pk2IoGUK523WUlC/LnuR34M/MEdiYrEPbGruD1Gw=
+			HjRwUEaCc1b3ahsEqKFinctCsZJu5EkzrNAv1KOTqto=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jUjKXhNUPVbC9gYDDWos953h5xMFiMuchmL7FMN7aRc=
+			Y0gPyqLzdlJVakQx/cIrm/dhWbSorS7wH56xD01yDO8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			k4NTeLx9Hte1AT95EDcqEzoxKs/0DBBsDNbbTNWLxwM=
+			uJUAVagNUMHMW3A9mSVtmXNoAEsgzktt36TMM97ceMs=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zyctPwUQXfgjXqBC5/xFq2ZiJ+e/opaSOXLpeEFuNt4=
+			JTlSf7dJT+eDQujSG3GtPJo2+Fx+Zd6SWoywtJ8OgBA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OvapPhPZga8ic4Gja+5ZFJlpJIxikMx3+aLDkc5yL7c=
+			IOJrLJ6cIMjRZnkmbdP326+0tQui0dnpTPgVtpsdsyY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			n/g1NVXIGeO8v5VuBCbzwk+qEboAsNLOb1BRcbZqcoQ=
+			0Rhii6Nf+idYrBqIvn4a+gBuN1Iksd6mg8XkqKh1Ack=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			OvapPhPZga8ic4Gja+5ZFJlpJIxikMx3+aLDkc5yL7c=
+			IOJrLJ6cIMjRZnkmbdP326+0tQui0dnpTPgVtpsdsyY=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			zyctPwUQXfgjXqBC5/xFq2ZiJ+e/opaSOXLpeEFuNt4=
+			JTlSf7dJT+eDQujSG3GtPJo2+Fx+Zd6SWoywtJ8OgBA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2cf7bjqTTGAcN29Wo3/vme0RnSjEzkoiwWILqbOf6A0=
+			uXr01IbsZGtrmrUPu7rL7ltsqkdYPxRZ1OgO+l+g/Tc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			VQGdxxe1ipu5Wq0zBWG2YMXIdvOIjr0TyX8yHUsbhKw=
+			ITYMkQAwvBNUQ5gv27975+evNhVeO4iA6ZsuZej/xoc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/KountSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2cf7bjqTTGAcN29Wo3/vme0RnSjEzkoiwWILqbOf6A0=
+			uXr01IbsZGtrmrUPu7rL7ltsqkdYPxRZ1OgO+l+g/Tc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/PrivacyInfo.xcprivacy</key>
@@ -213,7 +213,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3PXNvVdDzOkw34i5Wy+T7tFfcCA4Rmx+wPUBqbGQibo=
+			ksvb7UYSr6tpGXaevUWxm2CMNzDpyag/8sHceb8ZRSY=
 			</data>
 		</dict>
 	</dict>
